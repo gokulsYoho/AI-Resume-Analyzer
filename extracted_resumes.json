@@ -1,0 +1,213 @@
+{
+  "resume_01.pdf": {
+    "candidate_name": "Arjun Sundaram",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "years_of_experience": 4,
+    "education": [
+      "B"
+    ],
+    "strengths": [
+      "Clean API design",
+      "database indexing",
+      "unit testing"
+    ],
+    "gaps": [
+      "Limited exposure to frontend React development"
+    ],
+    "evidence": {
+      "Python": "with Python, FastAPI, PostgreSQL, and Docker.",
+      "FastAPI": "with Python, FastAPI, PostgreSQL, and Docker.",
+      "PostgreSQL": "with Python, FastAPI, PostgreSQL, and Docker.",
+      "Docker": "with Python, FastAPI, PostgreSQL, and Docker."
+    }
+  },
+  "resume_02.pdf": {
+    "candidate_name": "Deepika Venkatesh",
+    "skills": [
+      "SQL",
+      "Python",
+      "Pandas",
+      "Excel",
+      "PowerBI"
+    ],
+    "years_of_experience": 3,
+    "education": [
+      "B"
+    ],
+    "strengths": [
+      "Executive dashboarding",
+      "cohort analysis",
+      "stakeholder reporting"
+    ],
+    "gaps": [
+      "No production machine learning deployment experience"
+    ],
+    "evidence": {
+      "SQL": "using SQL, Python, Pandas, Excel, and PowerBI.",
+      "Python": "using SQL, Python, Pandas, Excel, and PowerBI.",
+      "Pandas": "using SQL, Python, Pandas, Excel, and PowerBI.",
+      "Excel": "using SQL, Python, Pandas, Excel, and PowerBI.",
+      "PowerBI": "using SQL, Python, Pandas, Excel, and PowerBI."
+    }
+  },
+  "resume_03.pdf": {
+    "candidate_name": "Karthikeyan R",
+    "skills": [
+      "Python",
+      "Flask",
+      "Git",
+      "Linux"
+    ],
+    "years_of_experience": 1,
+    "education": [
+      "B"
+    ],
+    "strengths": [
+      "Quick learner",
+      "strong debugging and problem-solving skills"
+    ],
+    "gaps": [
+      "Lacks cloud infrastructure and Kubernetes experience"
+    ],
+    "evidence": {
+      "Python": "with Python, Flask, Git, and Linux.",
+      "Flask": "with Python, Flask, Git, and Linux.",
+      "Git": "with Python, Flask, Git, and Linux.",
+      "Linux": "with Python, Flask, Git, and Linux."
+    }
+  },
+  "resume_04.pdf": {
+    "candidate_name": "Lakshmi Narayanan",
+    "skills": [
+      "Java enterprise microservices"
+    ],
+    "years_of_experience": 6,
+    "education": [
+      "M"
+    ],
+    "strengths": [
+      "End-to-end model training",
+      "text classification",
+      "cloud deployment"
+    ],
+    "gaps": [
+      "Limited experience with Java enterprise microservices"
+    ],
+    "evidence": {
+      "Java enterprise microservices": "with Java enterprise microservices."
+    }
+  },
+  "resume_05.txt": {
+    "candidate_name": "Praveen Kumar",
+    "skills": [
+      "SQL",
+      "Tableau",
+      "PowerBI",
+      "Excel"
+    ],
+    "years_of_experience": 5,
+    "education": [
+      "MBA in Business Analytics, PSG Institute (2021) Strengths: Financial forecasting, KPI automation, client presentations"
+    ],
+    "strengths": [
+      "Financial forecasting",
+      "KPI automation",
+      "client presentations"
+    ],
+    "gaps": [
+      "Needs hands-on Python scripting for ETL workflows"
+    ],
+    "evidence": {
+      "SQL": "in SQL, Tableau, PowerBI, and Excel.",
+      "Tableau": "in SQL, Tableau, PowerBI, and Excel.",
+      "PowerBI": "in SQL, Tableau, PowerBI, and Excel.",
+      "Excel": "in SQL, Tableau, PowerBI, and Excel."
+    }
+  },
+  "resume_06.txt": {
+    "candidate_name": "Sneha Rajagopal",
+    "skills": [
+      "Python",
+      "Django",
+      "FastAPI",
+      "React",
+      "AWS"
+    ],
+    "years_of_experience": 5,
+    "education": [
+      "B"
+    ],
+    "strengths": [
+      "End-to-end product delivery",
+      "microservices",
+      "CI/CD pipelines"
+    ],
+    "gaps": [
+      "No big-data Spark or Hadoop experience"
+    ],
+    "evidence": {
+      "Python": "in Python, Django, FastAPI, React, and AWS.",
+      "Django": "in Python, Django, FastAPI, React, and AWS.",
+      "FastAPI": "in Python, Django, FastAPI, React, and AWS.",
+      "React": "in Python, Django, FastAPI, React, and AWS.",
+      "AWS": "in Python, Django, FastAPI, React, and AWS."
+    }
+  },
+  "resume_07.txt": {
+    "candidate_name": "Vigneshwaran M",
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Airflow",
+      "Snowflake"
+    ],
+    "years_of_experience": 2,
+    "education": [
+      "B"
+    ],
+    "strengths": [
+      "Reliable ETL scheduling",
+      "data warehouse modeling"
+    ],
+    "gaps": [
+      "Limited statistical modeling and deep learning experience"
+    ],
+    "evidence": {
+      "Python": "with Python, SQL, Apache Airflow, and Snowflake.",
+      "SQL": "with Python, SQL, Apache Airflow, and Snowflake.",
+      "Apache Airflow": "with Python, SQL, Apache Airflow, and Snowflake.",
+      "Snowflake": "with Python, SQL, Apache Airflow, and Snowflake."
+    }
+  },
+  "resume_08.txt": {
+    "candidate_name": "Harini Subramanian",
+    "skills": [
+      "academic projects in Python",
+      "HTML",
+      "CSS",
+      "SQL"
+    ],
+    "years_of_experience": 0,
+    "education": [
+      "B"
+    ],
+    "strengths": [
+      "Strong Python fundamentals",
+      "clear technical documentation"
+    ],
+    "gaps": [
+      "No prior full-time industry or cloud deployment experience"
+    ],
+    "evidence": {
+      "academic projects in Python": "with academic projects in Python, HTML, CSS, and SQL.",
+      "HTML": "with academic projects in Python, HTML, CSS, and SQL.",
+      "CSS": "with academic projects in Python, HTML, CSS, and SQL.",
+      "SQL": "with academic projects in Python, HTML, CSS, and SQL."
+    }
+  }
+}

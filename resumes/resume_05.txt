@@ -1,0 +1,6 @@
+Praveen Kumar
+Business Intelligence Analyst | Coimbatore, India
+Experience: 5 years of experience in SQL, Tableau, PowerBI, and Excel.
+Education: MBA in Business Analytics, PSG Institute (2021)
+Strengths: Financial forecasting, KPI automation, client presentations.
+Gaps: Needs hands-on Python scripting for ETL workflows.

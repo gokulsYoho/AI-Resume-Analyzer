@@ -1,0 +1,6 @@
+Vigneshwaran M
+Data Engineer | Pune, India
+Experience: 2 years of experience building data pipelines with Python, SQL, Apache Airflow, and Snowflake.
+Education: B.E in Electronics and Communication, CEG Chennai (2024)
+Strengths: Reliable ETL scheduling, data warehouse modeling.
+Gaps: Limited statistical modeling and deep learning experience.

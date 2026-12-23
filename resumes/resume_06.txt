@@ -1,0 +1,6 @@
+Sneha Rajagopal
+Full Stack Python Developer | Chennai, India
+Experience: 5 years of experience in Python, Django, FastAPI, React, and AWS.
+Education: B.Tech in Computer Science, SRM University (2021)
+Strengths: End-to-end product delivery, microservices, CI/CD pipelines.
+Gaps: No big-data Spark or Hadoop experience.
